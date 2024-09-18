@@ -6,11 +6,11 @@ The purpose of this page is to act as a guide for scripting and using various lu
 > [!NOTE]
 Any variables defined are gone the next time said hook is ran. That's because Catalyst creates a new Lua runtime everytime the executable is launched. Then discards said runtime when it is closed. But this doesn't mean that variables cannot be accessed by different hooks. Because the runtime is started on startup, catalyst uses the same runtime to execute all the other hooks.
 
-## **1. Hooks**
+# **1. Hooks**
 
 Hooks are basically Lua scripts named differently maybe to avoid paying any royalties or maybe to just sound cool. They are files in the .catalyst directory and have the .cly extension. A hook is executed when specified in the config.cly.json file and will not execute if not specified in the config (that might change...). 
 
-## **Logging**
+# **Logging**
 
 Logging is really helpful in debugging. Which is why catalyst provides some functions for debugging purposes.
 Catalyst already has a logger built in, so it leverages that to provide logging to hooks.
@@ -30,7 +30,7 @@ error("Error")
 debug("debug")
 ```
 
-## **Environment variables**
+# **Environment variables**
 
 Catalyst has some functions built in for creating or editing environment variables. Those functions are:
 ```Lua
@@ -42,7 +42,7 @@ setenv("key", "value")
 ```
 `getenv` Gets the environment variable specified and returns the value and `setenv` sets a variable with the specified value in the current environment for later retrieval.
 
-## **Git functions**
+# **Git functions**
 
 Catalyst integrated some git functions, Although the git binary is not necessary, because the library that i use implements all of the actions without using the git binary. 
 Although i will need to add more functions, here are some basic ones:
