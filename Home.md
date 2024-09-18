@@ -6,7 +6,7 @@ The purpose of this page is to act as a guide for scripting and using various lu
 > [!NOTE]
 Any variables defined are gone the next time said hook is ran. That's because Catalyst creates a new Lua runtime everytime the executable is launched. Then discards said runtime when it is closed. But this doesn't mean that variables cannot be accessed by different hooks. Because the runtime is started on startup, catalyst uses the same runtime to execute all the other hooks.
 
-# **1. Hooks**
+# **Hooks**
 
 Hooks are basically Lua scripts named differently maybe to avoid paying any royalties or maybe to just sound cool. They are files in the .catalyst directory and have the .cly extension. A hook is executed when specified in the config.cly.json file and will not execute if not specified in the config (that might change...). 
 
