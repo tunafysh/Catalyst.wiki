@@ -1,3 +1,6 @@
+> [!WARNING]
+Documentation out of date. Will have to complete and change it.
+
 # **What is the purpose of this wiki?**
 The purpose of this page is to act as a guide for scripting and using various lua functions provided by the slightly modified built in  Lua runtime provided by the catalyst executable.
 
